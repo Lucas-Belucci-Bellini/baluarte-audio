@@ -1,0 +1,38 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-audio",
+  "titulo": "Áudio",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Áudio, FFT, síntese, rádio, processamento e player de som.",
+  "onda": 4,
+  "prioridade": "P2",
+  "rotas": [
+    "/musicas",
+    "/radio",
+    "/fft"
+  ],
+  "eventos": {
+    "emite": [],
+    "consome": [
+      "route:change"
+    ]
+  },
+  "dependencias": [
+    "baluarte-core",
+    "baluarte-shell"
+  ],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 14
+  }
+}
